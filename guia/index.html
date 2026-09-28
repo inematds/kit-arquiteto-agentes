@@ -1,13 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Kit do Arquiteto de Agentes — a especificação do seu agente numa página</title>
-<meta name="description" content="Sete modelos preenchíveis que viram a especificação de um agente de IA numa página, com prompt de ensaio simulado. Kit do curso Arquiteto de Trabalho com IA (INEMA).">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<meta content="Sete modelos preenchíveis que viram a especificação de um agente de IA numa página, com prompt de ensaio simulado. Kit do curso Arquiteto de Trabalho com IA (INEMA)." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
@@ -90,174 +91,158 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 </style>
-</head>
-<body>
+<link href="https://inematds.github.io/kit-arquiteto-agentes/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/kit-arquiteto-agentes/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/kit-arquiteto-agentes/guia/es/" hreflang="es" rel="alternate"/></head>
+<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">🏗️</span> Kit do Arquiteto de Agentes</a>
-  <span class="sep">|</span>
-  <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
-  </span>
-  <div class="links">
-    <a class="sec" href="#oque">O que é</a>
-    <a class="sec" href="#fluxo">Como funciona</a>
-    <a class="sec" href="#guia">Guia de uso</a>
-    <a class="sec" href="#exemplos">Exemplos</a>
-    <a class="sec" href="#roadmap">Roadmap</a>
-    <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/kit-arquiteto-agentes" target="_blank" rel="noopener">GitHub</a>
-  </div>
+<a class="brand" href="#top"><span class="emoji">🏗️</span> Kit do Arquiteto de Agentes</a>
+<span class="sep">|</span>
+<span class="clubpro">
+<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<span class="sep">-</span>
+<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+</span>
+<div class="links">
+<a class="sec" href="#oque">O que é</a>
+<a class="sec" href="#fluxo">Como funciona</a>
+<a class="sec" href="#guia">Guia de uso</a>
+<a class="sec" href="#exemplos">Exemplos</a>
+<a class="sec" href="#roadmap">Roadmap</a>
+<button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
+<a class="btn" href="https://github.com/inematds/kit-arquiteto-agentes" rel="noopener" target="_blank">GitHub</a>
+</div>
 </div></nav>
-
 <header class="hero" id="top">
-  <div class="glow"></div>
-  <div class="wrap">
-    <div>
-      <span class="chip">Kit de trabalho · humanos dirigem, agentes executam</span>
-      <h1>A especificação do seu agente <span class="amb">numa página</span></h1>
-      <p class="lead">Sete modelos preenchíveis, no navegador, sem instalar nada: você entra com um processo real da empresa e sai com a página que uma equipe de tecnologia consegue construir, mais o prompt para ensaiar o agente num chat de IA antes.</p>
-      <div class="cta">
-        <a class="btn" href="../">Abrir o kit</a>
-        <a class="btn ghost" href="#guia">Ver o passo a passo</a>
-      </div>
-    </div>
-    <figure><img src="assets/hero.jpg" alt="Profissional diante de uma prancheta com a planta de um processo"></figure>
-  </div>
+<div class="glow"></div>
+<div class="wrap">
+<div>
+<span class="chip">Kit de trabalho · humanos dirigem, agentes executam</span>
+<h1>A especificação do seu agente <span class="amb">numa página</span></h1>
+<p class="lead">Sete modelos preenchíveis, no navegador, sem instalar nada: você entra com um processo real da empresa e sai com a página que uma equipe de tecnologia consegue construir, mais o prompt para ensaiar o agente num chat de IA antes.</p>
+<div class="cta">
+<a class="btn" href="../">Abrir o kit</a>
+<a class="btn ghost" href="#guia">Ver o passo a passo</a>
+</div>
+</div>
+<figure><img alt="Profissional diante de uma prancheta com a planta de um processo" src="assets/hero.jpg"/></figure>
+</div>
 </header>
-
 <section id="oque"><div class="wrap">
-  <span class="chip">O que é</span>
-  <h2>O método do curso, pronto para reusar em cada processo</h2>
-  <p class="sub">O curso <a href="https://inematds.github.io/pffia/" target="_blank" rel="noopener">Arquiteto de Trabalho com IA</a> ensina a redesenhar um processo para humanos dirigirem e agentes executarem. O kit é a parte reutilizável: os sete artefatos que o curso produz, como formulários que geram a especificação sozinhos.</p>
-  <div class="grid g3">
-    <div class="card"><h3>🧩 Sete blocos, uma página</h3><p>Processo e resultado, mapa de seis elos, pedido de longo horizonte, cadeia de orquestração, inventário de contexto, ficha de qualidade e matriz de permissões. Preencheu, a especificação aparece montada.</p></div>
-    <div class="card"><h3>🔎 Lacunas detectadas na hora</h3><p>O kit aponta o que falta antes de você entregar: resultado escrito como "planilha enviada", sem ponto de aprovação, permissão sem dono, matriz frouxa, contexto preso na cabeça de alguém.</p></div>
-    <div class="card"><h3>🎭 Ensaio simulado</h3><p>Um botão monta o prompt com a especificação dentro. Cole num chat de IA: ele faz o papel do coordenador, respeita a matriz, aplica a ficha e devolve o que faltou.</p></div>
-  </div>
+<span class="chip">O que é</span>
+<h2>O método do curso, pronto para reusar em cada processo</h2>
+<p class="sub">O curso <a href="https://inematds.github.io/pffia/" rel="noopener" target="_blank">Arquiteto de Trabalho com IA</a> ensina a redesenhar um processo para humanos dirigirem e agentes executarem. O kit é a parte reutilizável: os sete artefatos que o curso produz, como formulários que geram a especificação sozinhos.</p>
+<div class="grid g3">
+<div class="card"><h3>🧩 Sete blocos, uma página</h3><p>Processo e resultado, mapa de seis elos, pedido de longo horizonte, cadeia de orquestração, inventário de contexto, ficha de qualidade e matriz de permissões. Preencheu, a especificação aparece montada.</p></div>
+<div class="card"><h3>🔎 Lacunas detectadas na hora</h3><p>O kit aponta o que falta antes de você entregar: resultado escrito como "planilha enviada", sem ponto de aprovação, permissão sem dono, matriz frouxa, contexto preso na cabeça de alguém.</p></div>
+<div class="card"><h3>🎭 Ensaio simulado</h3><p>Um botão monta o prompt com a especificação dentro. Cole num chat de IA: ele faz o papel do coordenador, respeita a matriz, aplica a ficha e devolve o que faltou.</p></div>
+</div>
 </div></section>
-
 <section id="fluxo"><div class="wrap">
-  <span class="chip">Como funciona</span>
-  <h2>Do processo de hoje à página que se constrói</h2>
-  <p class="sub">Tudo roda no seu navegador. Os dados ficam no armazenamento local da página, não saem para nenhum serviço. Você pode exportar um arquivo para guardar ou levar para outro computador.</p>
-  <div class="flow">
-    <span>Processo e resultado</span><span class="arr">→</span>
-    <span>Mapa de 6 elos</span><span class="arr">→</span>
-    <span>Pedido</span><span class="arr">→</span>
-    <span>Cadeia</span><span class="arr">→</span>
-    <span>Inventário</span><span class="arr">→</span>
-    <span>Ficha de qualidade</span><span class="arr">→</span>
-    <span>Matriz de permissões</span><span class="arr">→</span>
-    <span>Especificação + ensaio</span>
-  </div>
-  <div class="grid g3" style="margin-top:26px">
-    <div class="card"><span class="num">1</span><h3>Preencher</h3><p>Cada bloco tem uma dica de uma linha com a regra do curso e campos com exemplos reais. As tabelas (cadeia, inventário, ficha, matriz) crescem com um botão.</p></div>
-    <div class="card"><span class="num">2</span><h3>Gerar</h3><p>A especificação em texto aparece no fim da página e se atualiza a cada tecla. Copie, imprima em PDF ou baixe como .md.</p></div>
-    <div class="card"><span class="num">3</span><h3>Ensaiar e corrigir</h3><p>Descreva um caso fictício, copie o prompt de ensaio e cole no chat. Cada lacuna que voltar vira uma linha nova em algum bloco.</p></div>
-  </div>
+<span class="chip">Como funciona</span>
+<h2>Do processo de hoje à página que se constrói</h2>
+<p class="sub">Tudo roda no seu navegador. Os dados ficam no armazenamento local da página, não saem para nenhum serviço. Você pode exportar um arquivo para guardar ou levar para outro computador.</p>
+<div class="flow">
+<span>Processo e resultado</span><span class="arr">→</span>
+<span>Mapa de 6 elos</span><span class="arr">→</span>
+<span>Pedido</span><span class="arr">→</span>
+<span>Cadeia</span><span class="arr">→</span>
+<span>Inventário</span><span class="arr">→</span>
+<span>Ficha de qualidade</span><span class="arr">→</span>
+<span>Matriz de permissões</span><span class="arr">→</span>
+<span>Especificação + ensaio</span>
+</div>
+<div class="grid g3" style="margin-top:26px">
+<div class="card"><span class="num">1</span><h3>Preencher</h3><p>Cada bloco tem uma dica de uma linha com a regra do curso e campos com exemplos reais. As tabelas (cadeia, inventário, ficha, matriz) crescem com um botão.</p></div>
+<div class="card"><span class="num">2</span><h3>Gerar</h3><p>A especificação em texto aparece no fim da página e se atualiza a cada tecla. Copie, imprima em PDF ou baixe como .md.</p></div>
+<div class="card"><span class="num">3</span><h3>Ensaiar e corrigir</h3><p>Descreva um caso fictício, copie o prompt de ensaio e cole no chat. Cada lacuna que voltar vira uma linha nova em algum bloco.</p></div>
+</div>
 </div></section>
-
 <section id="pre"><div class="wrap">
-  <span class="chip">Pré-requisitos</span>
-  <h2>Um navegador e um processo real</h2>
-  <p class="sub">Nada para instalar. Para o ensaio simulado, qualquer chat de IA que aceite texto longo (ChatGPT, Claude, Copilot).</p>
-  <div class="grid g3">
-    <div class="card"><h3>Navegador atual</h3><p>Chrome, Edge, Firefox ou Safari. Funciona no celular, mas as tabelas ficam melhores no computador.</p><pre><span class="c"># abra o app</span>
+<span class="chip">Pré-requisitos</span>
+<h2>Um navegador e um processo real</h2>
+<p class="sub">Nada para instalar. Para o ensaio simulado, qualquer chat de IA que aceite texto longo (ChatGPT, Claude, Copilot).</p>
+<div class="grid g3">
+<div class="card"><h3>Navegador atual</h3><p>Chrome, Edge, Firefox ou Safari. Funciona no celular, mas as tabelas ficam melhores no computador.</p><pre><span class="c"># abra o app</span>
 <span class="s">https://inematds.github.io/kit-arquiteto-agentes/</span></pre></div>
-    <div class="card"><h3>Um processo escolhido</h3><p>Que se repete toda semana, envolve mais de uma pessoa e cujo erro custa dinheiro ou cliente. Se estiver em dúvida, faça a aula 1 do curso.</p><pre><span class="c"># o curso, se quiser o método inteiro</span>
+<div class="card"><h3>Um processo escolhido</h3><p>Que se repete toda semana, envolve mais de uma pessoa e cujo erro custa dinheiro ou cliente. Se estiver em dúvida, faça a aula 1 do curso.</p><pre><span class="c"># o curso, se quiser o método inteiro</span>
 <span class="s">https://inematds.github.io/pffia/</span></pre></div>
-    <div class="card"><h3>Dados fictícios para o ensaio</h3><p>A especificação não tem dado de cliente. O caso da bateria entra com nomes e valores inventados: o chat é um serviço fora da empresa.</p><pre><span class="c"># exemplo de caso</span>
+<div class="card"><h3>Dados fictícios para o ensaio</h3><p>A especificação não tem dado de cliente. O caso da bateria entra com nomes e valores inventados: o chat é um serviço fora da empresa.</p><pre><span class="c"># exemplo de caso</span>
 Cliente Ferragens Sol, sem compra há 120 dias,
 último produto: 40 sacos de cimento em maio</pre></div>
-  </div>
+</div>
 </div></section>
-
 <section id="guia"><div class="wrap">
-  <span class="chip">Guia de uso · passo a passo</span>
-  <h2>Da folha em branco à especificação ensaiada</h2>
-  <p class="sub">Uma sessão de 30 a 60 minutos para o primeiro processo. Os seguintes levam metade.</p>
-
-  <div class="step"><div class="b">1</div><div>
-    <h3>Abra o kit e carregue o exemplo da sua área</h3>
-    <p>O seletor "carregar exemplo por área" preenche os sete blocos com um caso completo: vendas (reativação de clientes), saúde (confirmação de consultas e glosas de convênio), contábil (cobrança de documentos e obrigações) ou advocacia (controle de prazos). Ao carregar, a "área" fica marcada e o kit passa a apontar lacunas específicas dela, como dado de paciente fora do alcance na saúde ou prazo processual que sempre chama humano na advocacia. Leia a especificação gerada, depois "zerar" e marque a sua área.</p>
+<span class="chip">Guia de uso · passo a passo</span>
+<h2>Da folha em branco à especificação ensaiada</h2>
+<p class="sub">Uma sessão de 30 a 60 minutos para o primeiro processo. Os seguintes levam metade.</p>
+<div class="step"><div class="b">1</div><div>
+<h3>Abra o kit e carregue o exemplo da sua área</h3>
+<p>O seletor "carregar exemplo por área" preenche os sete blocos com um caso completo: vendas (reativação de clientes), saúde (confirmação de consultas e glosas de convênio), contábil (cobrança de documentos e obrigações) ou advocacia (controle de prazos). Ao carregar, a "área" fica marcada e o kit passa a apontar lacunas específicas dela, como dado de paciente fora do alcance na saúde ou prazo processual que sempre chama humano na advocacia. Leia a especificação gerada, depois "zerar" e marque a sua área.</p>
 <pre><span class="k">abrir</span> <span class="s">https://inematds.github.io/kit-arquiteto-agentes/</span>  <span class="c"># → carregar exemplo por área → ler a especificação → zerar → área: a sua</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">2</div><div>
-    <h3>Blocos 1 e 2: processo, resultado e os seis elos</h3>
-    <p>Escreva o resultado dizendo o que a pessoa do outro lado passa a saber ou ter. Nas decisões, comece cada linha com R (regra) ou J (julgamento). O kit avisa se o resultado ficou como "planilha enviada" ou se nenhuma decisão tem R/J.</p>
+</div></div>
+<div class="step"><div class="b">2</div><div>
+<h3>Blocos 1 e 2: processo, resultado e os seis elos</h3>
+<p>Escreva o resultado dizendo o que a pessoa do outro lado passa a saber ou ter. Nas decisões, comece cada linha com R (regra) ou J (julgamento). O kit avisa se o resultado ficou como "planilha enviada" ou se nenhuma decisão tem R/J.</p>
 <pre><span class="k">Decisões</span>
 R · cliente tem cobrança em aberto? não abordar
 J · vale exceção de prazo para este cliente?  <span class="c"># J fica com a pessoa</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">3</div><div>
-    <h3>Bloco 3: o pedido de longo horizonte</h3>
-    <p>As cinco peças traduzem o mapa: objetivo é o resultado, contexto e restrições vêm das decisões de regra, critério é a verificação, aprovação é onde exceções e julgamentos entram. Sem critério ou sem aprovação, o kit marca lacuna.</p>
+</div></div>
+<div class="step"><div class="b">3</div><div>
+<h3>Bloco 3: o pedido de longo horizonte</h3>
+<p>As cinco peças traduzem o mapa: objetivo é o resultado, contexto e restrições vêm das decisões de regra, critério é a verificação, aprovação é onde exceções e julgamentos entram. Sem critério ou sem aprovação, o kit marca lacuna.</p>
 <pre><span class="k">Ponto de aprovação</span>
 Não envie nem registre nada. Apresente em lista, com o registro
 do que considerou e descartou, e espere meu ok.  <span class="c"># um erro barato não vira caro</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">4</div><div>
-    <h3>Bloco 4: a cadeia</h3>
-    <p>Um especialista por tipo de trabalho, entre dois e cinco. Para cada um, a ferramenta e o sistema que alcança, com a pergunta "tem porta de serviço?" (sim, não, ?). Escreva as regras do coordenador e o que o verificador confere.</p>
+</div></div>
+<div class="step"><div class="b">4</div><div>
+<h3>Bloco 4: a cadeia</h3>
+<p>Um especialista por tipo de trabalho, entre dois e cinco. Para cada um, a ferramenta e o sistema que alcança, com a pergunta "tem porta de serviço?" (sim, não, ?). Escreva as regras do coordenador e o que o verificador confere.</p>
 <pre><span class="k">+ especialista</span>  <span class="c"># menos de 2 ou mais de 5 → o kit avisa</span>
 Levanta a lista e o histórico · buscar no cadastro · cadastro de clientes · porta: sim</pre>
-  </div></div>
-
-  <div class="step"><div class="b">5</div><div>
-    <h3>Bloco 5: o inventário de contexto</h3>
-    <p>Uma linha por informação que o agente precisa. Na coluna "acessível", escolha o motivo quando não for: na cabeça de alguém, formato, sem porta de serviço. Essas linhas aparecem na especificação marcadas como trabalho antes do agente.</p>
+</div></div>
+<div class="step"><div class="b">5</div><div>
+<h3>Bloco 5: o inventário de contexto</h3>
+<p>Uma linha por informação que o agente precisa. Na coluna "acessível", escolha o motivo quando não for: na cabeça de alguém, formato, sem porta de serviço. Essas linhas aparecem na especificação marcadas como trabalho antes do agente.</p>
 <pre><span class="k">+ linha</span>
 Catálogo atual · na cabeça do estoque · conversa · <span class="s">não: na cabeça de alguém</span> · Jorge</pre>
-  </div></div>
-
-  <div class="step"><div class="b">6</div><div>
-    <h3>Blocos 6 e 7: qualidade e permissões</h3>
-    <p>Condições observáveis, cada uma numa faixa (tolerável, bloqueante, proibido). Parar e chamar separados, no máximo três motivos para chamar. Na matriz, as sete ações já vêm na escada padrão da primeira versão; ajuste e dê um dono a cada linha que não for "não pode".</p>
+</div></div>
+<div class="step"><div class="b">6</div><div>
+<h3>Blocos 6 e 7: qualidade e permissões</h3>
+<p>Condições observáveis, cada uma numa faixa (tolerável, bloqueante, proibido). Parar e chamar separados, no máximo três motivos para chamar. Na matriz, as sete ações já vêm na escada padrão da primeira versão; ajuste e dê um dono a cada linha que não for "não pode".</p>
 <pre><span class="k">Matriz</span>  <span class="c"># ler/escrever: pode · alterar/enviar: com aprovação · comprar/apagar/aprovar: não pode</span>
 enviar · com aprovação · dono: vendedor da região</pre>
-  </div></div>
-
-  <div class="step"><div class="b">7</div><div>
-    <h3>Gerar, ensaiar, corrigir</h3>
-    <p>Leia a lista de lacunas abaixo da especificação e resolva o que der. Descreva um caso fictício, copie o prompt de ensaio e cole no chat. Cada item da lista de "o que faltou" vira uma linha nova em algum bloco. Rode com três casos: um comum, um difícil e a exceção.</p>
+</div></div>
+<div class="step"><div class="b">7</div><div>
+<h3>Gerar, ensaiar, corrigir</h3>
+<p>Leia a lista de lacunas abaixo da especificação e resolva o que der. Descreva um caso fictício, copie o prompt de ensaio e cole no chat. Cada item da lista de "o que faltou" vira uma linha nova em algum bloco. Rode com três casos: um comum, um difícil e a exceção.</p>
 <pre><span class="k">copiar prompt com a especificação</span>  <span class="c"># cole no ChatGPT / Claude / Copilot</span>
 <span class="k">baixar .md</span> · <span class="k">imprimir / PDF</span> · <span class="k">exportar (.json)</span>  <span class="c"># guardar ou levar para outro computador</span></pre>
-  </div></div>
+</div></div>
 </div></section>
-
 <section id="exemplos"><div class="wrap">
-  <span class="chip">Exemplos</span>
-  <h2>O kit com o exemplo carregado</h2>
-  <p class="sub">Caso de reativação de clientes de uma distribuidora de material de construção, o mesmo fio condutor do curso.</p>
-  <div class="ex">
-    <figure><img src="assets/ex1.jpg" alt="Bloco 7, matriz de permissões, com as sete ações e os donos preenchidos"><figcaption>Bloco 7: a matriz de permissões com a escada da primeira versão e um dono por linha.</figcaption></figure>
-    <figure><img src="assets/ex2.jpg" alt="Especificação em uma página gerada pelo kit, com a lista de lacunas"><figcaption>A especificação gerada e a lista de lacunas: três linhas de contexto ainda presas na cabeça de alguém.</figcaption></figure>
-  </div>
+<span class="chip">Exemplos</span>
+<h2>O kit com o exemplo carregado</h2>
+<p class="sub">Caso de reativação de clientes de uma distribuidora de material de construção, o mesmo fio condutor do curso.</p>
+<div class="ex">
+<figure><img alt="Bloco 7, matriz de permissões, com as sete ações e os donos preenchidos" src="assets/ex1.jpg"/><figcaption>Bloco 7: a matriz de permissões com a escada da primeira versão e um dono por linha.</figcaption></figure>
+<figure><img alt="Especificação em uma página gerada pelo kit, com a lista de lacunas" src="assets/ex2.jpg"/><figcaption>A especificação gerada e a lista de lacunas: três linhas de contexto ainda presas na cabeça de alguém.</figcaption></figure>
+</div>
 </div></section>
-
 <section id="roadmap"><div class="wrap">
-  <span class="chip">Roadmap</span>
-  <h2>O que existe e o que vem</h2>
-  <p class="sub">O kit é deliberadamente simples: uma página, sem conta, sem nada rodando fora do seu navegador. Os cadernos por profissão (saúde, contábil, advocacia) usam os presets do kit como fio condutor.</p>
-  <div class="phase"><div class="tag">v1 · hoje</div><div class="d"><strong>Sete blocos, especificação, lacunas e ensaio</strong><span>Salvamento local, exportar/importar .json, copiar/imprimir/baixar .md, quatro exemplos por área (vendas, saúde, contábil, advocacia) com regras de lacuna específicas, tema claro/escuro.</span></div></div>
-  <div class="phase"><div class="tag">v1.1</div><div class="d"><strong>Vários processos no mesmo navegador</strong><span>Trocar entre especificações salvas (os dez processos críticos da aula 8) sem exportar e importar.</span></div></div>
-  <div class="phase"><div class="tag">v1.2</div><div class="d"><strong>Bateria de casos estruturada</strong><span>Tabela de casos com resultado esperado e coluna de "passou/parou/errou" por rodada de ensaio.</span></div></div>
+<span class="chip">Roadmap</span>
+<h2>O que existe e o que vem</h2>
+<p class="sub">O kit é deliberadamente simples: uma página, sem conta, sem nada rodando fora do seu navegador. Os cadernos por profissão (saúde, contábil, advocacia) usam os presets do kit como fio condutor.</p>
+<div class="phase"><div class="tag">v1 · hoje</div><div class="d"><strong>Sete blocos, especificação, lacunas e ensaio</strong><span>Salvamento local, exportar/importar .json, copiar/imprimir/baixar .md, quatro exemplos por área (vendas, saúde, contábil, advocacia) com regras de lacuna específicas, tema claro/escuro.</span></div></div>
+<div class="phase"><div class="tag">v1.1</div><div class="d"><strong>Vários processos no mesmo navegador</strong><span>Trocar entre especificações salvas (os dez processos críticos da aula 8) sem exportar e importar.</span></div></div>
+<div class="phase"><div class="tag">v1.2</div><div class="d"><strong>Bateria de casos estruturada</strong><span>Tabela de casos com resultado esperado e coluna de "passou/parou/errou" por rodada de ensaio.</span></div></div>
 </div></section>
-
 <footer>
-  <div class="wrap">
-    <div class="pill">HTML</div><div class="pill">CSS</div><div class="pill">JavaScript sem dependências</div>
-    <p style="margin-top:18px">Kit do Arquiteto de Agentes · derivado do curso <a href="https://inematds.github.io/pffia/">Arquiteto de Trabalho com IA</a> ·
+<div class="wrap">
+<div class="pill">HTML</div><div class="pill">CSS</div><div class="pill">JavaScript sem dependências</div>
+<p style="margin-top:18px">Kit do Arquiteto de Agentes · derivado do curso <a href="https://inematds.github.io/pffia/">Arquiteto de Trabalho com IA</a> ·
       <a href="https://github.com/inematds/kit-arquiteto-agentes">inematds/kit-arquiteto-agentes</a> ·
       <a href="https://inema.club">INEMA.CLUB</a></p>
-  </div>
+</div>
 </footer>
-
 <script>
   (function(){
     var KEY='kit-arquiteto-agentes-theme';
