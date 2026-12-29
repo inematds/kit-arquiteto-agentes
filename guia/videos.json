@@ -9,7 +9,17 @@
    "titulo": "Escreva o que o seu agente de IA não pode fazer antes de construir | Kit do Arquiteto de Agentes",
    "data": "2026-12-29",
    "canal": "",
-   "fonte": "auto"
+   "fonte": "manual"
+  },
+  {
+   "id": "H7rFkUgCjok",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Não mande construir um agente de IA sem escrever esta página antes: Kit do Arquiteto de Agentes",
+   "data": "2026-12-29",
+   "canal": "",
+   "fonte": "manual"
   }
  ]
 }
